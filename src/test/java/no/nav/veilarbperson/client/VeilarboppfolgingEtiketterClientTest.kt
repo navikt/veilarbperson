@@ -211,13 +211,14 @@ class VeilarboppfolgingEtiketterClientTest : VeilarboppfolgingEtiketterClientTes
     }
 
     @Test
-    fun `alle ti gyldige utmeldingskandidattagger mappes`() {
+    fun `alle elleve gyldige utmeldingskandidattagger mappes`() {
         val gyldige = UtmeldingskandidatEtikett.entries.filterNot { it.erUkjent }
-        assertThat(gyldige).hasSize(10)
+        assertThat(gyldige).hasSize(11)
         assertThat(gyldige).contains(
             UtmeldingskandidatEtikett.FOLKEREGISTERSTATUS_UKJENT,
             UtmeldingskandidatEtikett.FOLKEREGISTERSTATUS_INGEN_STATUS,
-            UtmeldingskandidatEtikett.IKKE_LENGER_SYKMELDT_UTEN_ARBEIDSGIVER
+            UtmeldingskandidatEtikett.IKKE_LENGER_SYKMELDT_UTEN_ARBEIDSGIVER,
+            UtmeldingskandidatEtikett.IKKE_LENGER_SYKMELDT_MED_ARBEIDSGIVER,
         )
 
         for (etikett in gyldige) {

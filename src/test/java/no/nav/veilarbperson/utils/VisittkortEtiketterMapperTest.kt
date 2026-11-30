@@ -141,9 +141,9 @@ class VisittkortEtiketterMapperTest {
     }
 
     @Test
-    fun `alle ti utmeldingskandidattagger er positive og ikke kildefeil`() {
+    fun `alle elleve utmeldingskandidattagger er positive og ikke kildefeil`() {
         val tagger = UtmeldingskandidatEtikett.entries.filter { !it.erUkjent }
-        assertThat(tagger).hasSize(10)
+        assertThat(tagger).hasSize(11)
         assertThat(tagger).contains(UtmeldingskandidatEtikett.IKKE_LENGER_SYKMELDT_UTEN_ARBEIDSGIVER)
         for (tag in tagger) {
             val resultat = VisittkortEtiketterMapper.map(
