@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -25,7 +25,7 @@
         <poao-tilgang.version>4.2026.10.02_08.32-32a40f5f5ced</poao-tilgang.version>
         <!-- Midlertidig override pga Tomcat-CVE-er. Fjernes når Spring Boot henter ny versjon -->
         <tomcat.version>11.0.25</tomcat.version>
-        <unleash.version>12.3.0</unleash.version>
+        <unleash.version>12.3.2</unleash.version>
     </properties>
 
     <build>
